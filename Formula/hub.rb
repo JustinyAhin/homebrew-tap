@@ -21,13 +21,13 @@ end
 class Hub < Formula
   desc "Read project context and report work to Justin's Hub"
   homepage "https://hub.segbedji.com"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://api.github.com/repos/JustinyAhin/hub/releases/assets/836149738",
+    url "https://api.github.com/repos/JustinyAhin/hub/releases/assets/836325867",
         using: HubReleaseDownloadStrategy, asset_name: "hub-darwin-arm64"
-    sha256 "73d5f0c3649f3fb8d84cd44944e44cbdd1fb79f5c1f4c2e98ae568b6d694a7eb"
+    sha256 "0e34f7a6c720974623d3ff3c8b6fed9773aaf5fbcc9400c7d9934cfc231bc6cd"
 
     define_method(:install) do
       File.chmod(0o755, "hub-darwin-arm64")
@@ -38,9 +38,9 @@ class Hub < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://api.github.com/repos/JustinyAhin/hub/releases/assets/836149742",
+    url "https://api.github.com/repos/JustinyAhin/hub/releases/assets/836325871",
         using: HubReleaseDownloadStrategy, asset_name: "hub-linux-amd64"
-    sha256 "4770d665608a11f5c366243edf9fe47654a47b3b2ea9ce02440017f49789c88e"
+    sha256 "d48e471259163926e03a5e2e596f38e634ce3cfce3c62e322bc39fe7610e73fb"
 
     define_method(:install) do
       File.chmod(0o755, "hub-linux-amd64")
